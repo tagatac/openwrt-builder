@@ -8,8 +8,8 @@ on:
 
 env:
   REMOTE_REPOSITORY: openwrt/openwrt
-  REMOTE_BRANCH: master
-  CONFIG_FILE: pmarques.bpi-r4.config
+  REMOTE_BRANCH: v25.12.2
+  CONFIG_FILE: tagatac.bpi-r4.config
   RELEASE_PREFIX: bananapi-r4
 
 jobs:  
